@@ -7,19 +7,15 @@ struct ContentView: View {
                 .tabItem {
                     Label("Today", systemImage: "house.fill")
                 }
-
-            // Placeholder tabs — build these next
-            Text("History")
+            HistoryView()
                 .tabItem {
                     Label("History", systemImage: "calendar")
                 }
-
-            Text("Library")
+            LibraryView()
                 .tabItem {
                     Label("Library", systemImage: "list.bullet")
                 }
-
-            Text("Profile")
+            ProfileView()
                 .tabItem {
                     Label("Profile", systemImage: "person.fill")
                 }

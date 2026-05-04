@@ -85,7 +85,7 @@ struct DashboardView: View {
 
     private var progressHeader: some View {
         HStack(spacing: 20) {
-            ProgressRingView(
+            AnimatedProgressRing(
                 progress: progress,
                 taken: takenCount,
                 total: activeSupplements.count,

@@ -5,8 +5,13 @@ import SwiftData
 struct SupplementTrackerApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView()
         }
-        .modelContainer(for: [Supplement.self, IntakeLog.self])
+        .modelContainer(for: [
+            Supplement.self,
+            IntakeLog.self,
+            SupplementStack.self,
+            UserProfile.self
+        ])
     }
 }
