@@ -1,24 +1,28 @@
-//
-//  ContentView.swift
-//  SupplementTrack
-//
-//  Created by Ethan Garcia on 4/28/26.
-//
-
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
-    }
-}
+        TabView {
+            DashboardView()
+                .tabItem {
+                    Label("Today", systemImage: "house.fill")
+                }
 
-#Preview {
-    ContentView()
+            // Placeholder tabs — build these next
+            Text("History")
+                .tabItem {
+                    Label("History", systemImage: "calendar")
+                }
+
+            Text("Library")
+                .tabItem {
+                    Label("Library", systemImage: "list.bullet")
+                }
+
+            Text("Profile")
+                .tabItem {
+                    Label("Profile", systemImage: "person.fill")
+                }
+        }
+    }
 }
